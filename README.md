@@ -12,8 +12,11 @@
 
 <p align="center">
   <a href="https://greedyexile.com"><strong>Live App</strong></a> ·
-  <a href="https://greedyexile.com/tutorial">Setup Tutorial</a> ·
+  <a href="https://greedyexile.com/poe2-inflation">PoE 2 Inflation</a> ·
+  <a href="https://greedyexile.com/poe2-stash-tracker">PoE 2 Stash Tracker</a> ·
+  <a href="https://greedyexile.com/tutorial">Tutorial</a> ·
   <a href="https://greedyexile.com/about">About</a> ·
+  <a href="https://greedyexile.com/privacy">Privacy</a> ·
   <a href="https://discord.gg/TAuctpPgjT">Discord</a> ·
   <a href="https://ko-fi.com/dreadpiratenear">Ko-fi</a> ·
   <a href="mailto:contact@greedyexile.com">contact@greedyexile.com</a>
@@ -71,9 +74,9 @@ Full 2-minute walkthrough: **[greedyexile.com/tutorial](https://greedyexile.com/
 
 ## Technical Overview
 
-- **Frontend:** React, TypeScript, Vite, Tailwind CSS with real canonical routes (`/`, `/tutorial`, `/about`), per-route SEO metadata, and `SoftwareApplication` / `FAQPage` structured data.
+- **Frontend:** React, TypeScript, Vite, Tailwind CSS with real canonical routes (`/`, `/poe2-inflation`, `/poe2-stash-tracker`, `/tutorial`, `/about`, `/privacy`), per-route SEO metadata, and `SoftwareApplication` / `FAQPage` structured data.
 - **Backend:** Node.js, TypeScript, Express, and embedded SQLite (`node:sqlite`) for fast, isolated multi-user workspaces.
-- **Extension:** Manifest V3 WebExtension (`v1.7.5`), signed via Mozilla AMO for Firefox with self-hosted `updates.json`, strict origin validation on the message bridge, and zero external trackers.
+- **Extension:** Manifest V3 WebExtension (`v1.7.6`, least-privilege Chrome Web Store & Mozilla Add-ons listings submitted for review), strict origin validation on the message bridge, and zero external trackers.
 - **Security & Delivery:** Passwords hashed with `scrypt`, `HttpOnly; SameSite=Strict; Secure` sessions, rate-limiting, containerized runtime behind dedicated TLS termination, Cloudflare `Full (Strict)` + HTTP/3 + HSTS + edge caching, and RFC 6238 TOTP 2FA-protected operator controls.
 - **Pricing Data:** Powered by [poe.ninja](https://poe.ninja/poe2/economy) PoE 2 exchange feeds.
 
