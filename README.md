@@ -13,7 +13,9 @@
 <p align="center">
   <a href="https://greedyexile.com"><strong>Live App</strong></a> ·
   <a href="https://greedyexile.com/poe2-inflation">PoE 2 Inflation</a> ·
+  <a href="https://greedyexile.com/poe2-trends">Economy Trends</a> ·
   <a href="https://greedyexile.com/poe2-stash-tracker">PoE 2 Stash Tracker</a> ·
+  <a href="https://chromewebstore.google.com/detail/greedyexile/khnehpdbddoklcggbpegpknjnplkedhn">Chrome Web Store</a> ·
   <a href="https://greedyexile.com/tutorial">Tutorial</a> ·
   <a href="https://greedyexile.com/about">About</a> ·
   <a href="https://greedyexile.com/privacy">Privacy</a> ·
@@ -57,7 +59,7 @@ Every value, chart, and table focuses on the items you can actually liquidate qu
 
 ## How Sync & Privacy Work
 
-Because Path of Exile 2 does not expose a direct stash API yet, GreedyExile uses a lightweight companion browser extension (**Mozilla-signed Firefox `.xpi`** with automatic updates, and **Chrome / Edge unpacked `.zip`**):
+Because Path of Exile 2 does not expose a direct stash API yet, GreedyExile uses a lightweight companion browser extension (**[Chrome Web Store](https://chromewebstore.google.com/detail/greedyexile/khnehpdbddoklcggbpegpknjnplkedhn)** for Chrome/Edge/Brave, and **Mozilla-signed Firefox `.xpi`** with automatic updates):
 
 1. Mark the stash tabs you want to track **Public** in-game.
 2. Keep a logged-in `pathofexile.com/trade2` tab open and click **Sync Stash**.
@@ -74,9 +76,9 @@ Full 2-minute walkthrough: **[greedyexile.com/tutorial](https://greedyexile.com/
 
 ## Technical Overview
 
-- **Frontend:** React, TypeScript, Vite, Tailwind CSS with real canonical routes (`/`, `/poe2-inflation`, `/poe2-stash-tracker`, `/tutorial`, `/about`, `/privacy`), per-route SEO metadata, and `SoftwareApplication` / `FAQPage` structured data.
+- **Frontend:** React, TypeScript, Vite, Tailwind CSS with real canonical routes (`/`, `/poe2-inflation`, `/poe2-trends`, `/poe2-stash-tracker`, `/tutorial`, `/about`, `/privacy`), per-route SEO metadata, and `SoftwareApplication` / `FAQPage` structured data.
 - **Backend:** Node.js, TypeScript, Express, and embedded SQLite (`node:sqlite`) for fast, isolated multi-user workspaces.
-- **Extension:** Manifest V3 WebExtension (`v1.7.6`, least-privilege Chrome Web Store & Mozilla Add-ons listings submitted for review), strict origin validation on the message bridge, and zero external trackers.
+- **Extension:** Manifest V3 WebExtension (`v1.7.6` live on the [Chrome Web Store](https://chromewebstore.google.com/detail/greedyexile/khnehpdbddoklcggbpegpknjnplkedhn); `v1.7.7` listed submission pending review on Mozilla Add-ons), strict origin validation on the message bridge, and zero external trackers.
 - **Security & Delivery:** Passwords hashed with `scrypt`, `HttpOnly; SameSite=Strict; Secure` sessions, rate-limiting, containerized runtime behind dedicated TLS termination, Cloudflare `Full (Strict)` + HTTP/3 + HSTS + edge caching, and RFC 6238 TOTP 2FA-protected operator controls.
 - **Pricing Data:** Powered by [poe.ninja](https://poe.ninja/poe2/economy) PoE 2 exchange feeds.
 
