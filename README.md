@@ -16,6 +16,7 @@
   <a href="https://greedyexile.com/poe2-trends">Economy Trends</a> ·
   <a href="https://greedyexile.com/poe2-stash-tracker">PoE 2 Stash Tracker</a> ·
   <a href="https://chromewebstore.google.com/detail/greedyexile/khnehpdbddoklcggbpegpknjnplkedhn">Chrome Web Store</a> ·
+  <a href="https://x.com/greedyexilecom">X</a> ·
   <a href="https://greedyexile.com/tutorial">Tutorial</a> ·
   <a href="https://greedyexile.com/about">About</a> ·
   <a href="https://greedyexile.com/privacy">Privacy</a> ·
@@ -101,6 +102,7 @@ Found a bug, missing item category, or rate-limit edge case?
 
 - Open an issue in this repository ([Bug report](.github/ISSUE_TEMPLATE/bug_report.md) · [Feature request](.github/ISSUE_TEMPLATE/feature_request.md))
 - Join Discord (`#sync-help`): **[discord.gg/TAuctpPgjT](https://discord.gg/TAuctpPgjT)**
+- Follow updates on X: **[@greedyexilecom](https://x.com/greedyexilecom)**
 - Email: **[contact@greedyexile.com](mailto:contact@greedyexile.com)**
 
 ---
